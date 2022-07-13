@@ -20,9 +20,9 @@
 
 ## (null S) Issues
 
-Page Name         | Last Modified     | Assigned       | Milestone | Est | Pct | Label     | Title
-------------------|-------------------|----------------|-----------|-----|-----|-----------|-------
-[Z0001.md](Z0001) | 20220712 1506 CDT | (null A)       | (null M)  | 0E  | 0P  | (null L)  | Test Issue
+Page Name         | Assigned       | Milestone | Est | Pct | Label     | Title
+------------------|----------------|-----------|-----|-----|-----------|-------
+[Z0001.md](Z0001) | (null A)       | (null M)  | 0E  | 0P  | (null L)  | Test Issue
 
 **Total (null S) Issues:** 1
 
