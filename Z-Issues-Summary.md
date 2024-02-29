@@ -1,5 +1,5 @@
 ## Statuses
-* **(null S)** - 1
+* **[(null S)](Z-Issues-Summary#(null S)-issues)** - 1
 
 **Total Statuses:** 1
 
